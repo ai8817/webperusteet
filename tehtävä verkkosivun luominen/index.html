@@ -3,19 +3,254 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HTML-harjoitussivu, joka sisältää linkkejä, listoja, kuvia ja taulukoita."
+    />
+    <meta name="keywords" content="HTML, CSS, JavaScript, JAMK, verkkosivu" />
+    <link href="style.css" rel="stylesheet" />
     <title>Basic Web Page</title>
+    <style>
+      table {
+        border-collapse: collapse;
+        margin: 10px;
+      }
+
+      th,
+      td {
+        border: 1px solid #666;
+        width: 40px;
+        height: 32px;
+        text-align: center;
+        vertical-align: middle;
+        font-family: Arial, sans-serif;
+      }
+
+      th {
+        font-weight: bold;
+      }
+    </style>
   </head>
   <body>
-    <h1>Basic Web Page</h1>
+    <header>
+      <img src="img/banner.jpg" alt="Banner" width="1500" />
 
-    <p>
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua.
-    </p>
+      <h1 id="top">Basic Web Page</h1>
+    </header>
+    <nav>
+      <ul>
+        <li>
+          <a href="#chapter1">First Chapter</a>
+        </li>
+        <li>
+          <a href="#chapter2">Second Chapter</a>
+        </li>
+        <li>
+          <a href="#chapter3">Third Chapter</a>
+        </li>
+      </ul>
+    </nav>
 
-    <p>
-      Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-      aliquip ex ea commodo consequat.
-    </p>
+    <main>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+
+      <p>
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
+        ut aliquip ex ea commodo consequat.
+      </p>
+      <!-- Järjestelemätön lista -->
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+
+      <img src="img/web.jpg" alt="Web" width="200" />
+
+      <h2 id="chapter1">1<sup>st</sup> Chapter</h2>
+
+      <!--järjestetty lista-->
+      <ol>
+        <li>Design a website</li>
+        <li>Build the website structure using HTML</li>
+        <li>Style the website using CSS</li>
+        <li>Add interactivity using JavaScript</li>
+      </ol>
+
+      <p>
+        Lorem ipsum dolor sit amet, <i>consectetur adipiscing elit</i>. Sed do
+        eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+
+      <p>
+        Ut enim ad minim veniam, <strong>quis nostrud exercitation</strong>
+        ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+
+      <p>
+        <b>Important example text.</b>
+        H<sub>2</sub>O is a common chemical formula.
+      </p>
+
+      <img src="img/code.jpg" alt="Code" width="200" />
+
+      <!--
+        This is a comment in HTML.
+        Comments are not visible on the website.
+        They can contain multiple lines of text.
+    -->
+
+      <h2 id="chapter2">2<sup>nd</sup> Chapter</h2>
+
+      <p>
+        Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam
+        varius, turpis et commodo pharetra, est eros bibendum elit.
+      </p>
+
+      <!-- Description list -->
+      <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+        <dt>JavaScript</dt>
+        <dd>Programming language for web development</dd>
+      </dl>
+
+      <a href="https://www.jamk.fi/">
+        <img
+          src="https://picsum.photos/400/200/"
+          alt="Satunnainen kuva"
+          width="400"
+          height="200"
+        />
+      </a>
+      <h2 id="chapter3">3<sup>rd</sup> Chapter</h2>
+
+      <p>
+        Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet,
+        ante. Donec eu libero sit amet quam egestas semper.
+      </p>
+
+      <ul>
+        <li>
+          HTML
+          <ul>
+            <li>HTML5</li>
+            <li>HTML4</li>
+          </ul>
+        </li>
+        <li>
+          CSS
+          <ul>
+            <li>CSS3</li>
+            <li>CSS2</li>
+          </ul>
+        </li>
+        <li>
+          JavaScript
+          <ul>
+            <li>ES6</li>
+            <li>ES5</li>
+          </ul>
+        </li>
+      </ul>
+
+      <p>
+        Aenean ultricies mi vitae est. Mauris placerat eleifend leo. Quisque sit
+        amet est et sapien ullamcorper pharetra.
+      </p>
+
+      <!-- Ylempi taulukko -->
+      <table>
+        <tr>
+          <th>C1</th>
+          <th>C2</th>
+          <th>C3</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>2</td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td>A</td>
+          <td>B</td>
+          <td>C</td>
+        </tr>
+      </table>
+
+      <!-- Keskimmäinen taulukko (C1 yhdistetty kahden rivin yli) -->
+      <table>
+        <tr>
+          <th rowspan="2">C1</th>
+          <th>C2</th>
+          <th>C3</th>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td>A</td>
+          <td>B</td>
+          <td>C</td>
+        </tr>
+      </table>
+      <!-- Alin taulukko (1&2 yhdistetty) -->
+      <table>
+        <tr>
+          <th>C1</th>
+          <th>C2</th>
+          <th>C3</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>2</td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td colspan="2">1</td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td>A</td>
+          <td>B</td>
+          <td>C</td>
+        </tr>
+      </table>
+
+      <h2>Hello World Code Snippets</h2>
+      <pre>
+      <code>
+        &lt;!DOCTYPE html&gt;
+        &lt;html lang="fi"&gt;
+        &lt;head&gt;
+          &lt;meta charset="UTF-8"&gt;
+          &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+          &lt;title&gt;Hello World&lt;/title&gt;
+        &lt;/head&gt;
+        &lt;body&gt;
+          &lt;h1&gt;Hello, World!&lt;/h1&gt;
+        &lt;/body&gt;
+        &lt;/html&gt;
+      </code>
+    </pre>
+
+      <p>
+        For more information, visit
+        <a href="https://www.jamk.fi/">JAMK's website</a>.
+      </p>
+      <p>
+        <a href="#top">To the top &gt;&gt;&gt;</a>
+      </p>
+    </main>
+
+    <footer>
+      <p>&copy; Copyright by Annukka</p>
+    </footer>
   </body>
 </html>
